@@ -1,0 +1,15 @@
+{
+  "name": "Matrix Null Sector",
+  "bg": "#020c09",
+  "text": "#d6ffea",
+  "accent": "#42ff94",
+  "background": {
+    "sky": ["#000604", "#02170f", "#000805"],
+    "veil": 0.43,
+    "layers": [
+      {"type":"shader", "shader":"matrix-null-sector.wgsl"},
+      {"type":"particles", "shape":"glow", "count":48, "size":[2,13], "speed":[5,29], "direction":[0,1], "alpha":[0.14,0.52], "colors":["#02ff79","#94ffd4"], "depth":0.7, "twinkle":0.62}
+    ],
+    "post": {"bloom":0.45, "threshold":0.58, "vignette":0.26}
+  }
+}
